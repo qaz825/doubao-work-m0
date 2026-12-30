@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="豆包工作台 M0 主控">
+  <defs>
+    <radialGradient id="bg" cx="28%" cy="45%" r="85%">
+      <stop offset="0" stop-color="#1a110d"/>
+      <stop offset=".45" stop-color="#090b14"/>
+      <stop offset="1" stop-color="#04060c"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff9a55" stop-opacity=".5"/>
+      <stop offset=".5" stop-color="#ff7a45" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ff7a45" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="star" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3df"/>
+      <stop offset=".45" stop-color="#ffc073"/>
+      <stop offset="1" stop-color="#ff7a45"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff7ea"/>
+      <stop offset=".5" stop-color="#ffd3a1"/>
+      <stop offset="1" stop-color="#ff8a4c"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff8a4c" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ff8a4c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="divider" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ffd9b0" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+
+  <rect width="1280" height="480" fill="url(#bg)"/>
+  <ellipse cx="240" cy="240" rx="320" ry="270" fill="url(#halo)"/>
+
+  <g fill="none" stroke="#ffcf9e" stroke-opacity=".07">
+    <path d="M0 392 C 240 332 430 452 650 382 S 1040 322 1280 374" stroke-width="1"/>
+    <path d="M0 424 C 260 374 460 462 700 412 S 1060 362 1280 406" stroke-width="1"/>
+  </g>
+
+  <g transform="translate(240 240)">
+    <circle r="110" fill="#ff8a4c" opacity=".5" filter="url(#soft2)"/>
+
+    <g opacity=".6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+      <circle r="168" fill="none" stroke="#ffd9b0" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="3 15" stroke-linecap="round"/>
+    </g>
+
+    <g transform="rotate(-24)">
+      <animateTransform attributeName="transform" type="rotate" values="-24;336" dur="22s" repeatCount="indefinite"/>
+      <ellipse rx="196" ry="60" fill="none" stroke="#ffb37a" stroke-opacity=".42" stroke-width="1.2"/>
+      <circle r="7" fill="#ffe6c2">
+        <animateMotion dur="9s" repeatCount="indefinite" path="M 196 0 A 196 60 0 1 1 -196 0 A 196 60 0 1 1 196 0"/>
+      </circle>
+    </g>
+
+    <g transform="rotate(58)">
+      <animateTransform attributeName="transform" type="rotate" values="58;-302" dur="17s" repeatCount="indefinite"/>
+      <ellipse rx="184" ry="96" fill="none" stroke="#ffc892" stroke-opacity=".26" stroke-width="1"/>
+      <circle r="5" fill="#ffd2a0" opacity=".9">
+        <animateMotion dur="12s" repeatCount="indefinite" path="M 184 0 A 184 96 0 1 0 -184 0 A 184 96 0 1 0 184 0"/>
+      </circle>
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="scale" values="1;1.045;1" dur="4.2s" repeatCount="indefinite"/>
+      <path d="M0 -61.6 C5.6 -28.8 28.8 -5.6 61.6 0 C28.8 5.6 5.6 28.8 0 61.6 C-5.6 28.8 -28.8 5.6 -61.6 0 C-28.8 -5.6 -5.6 -28.8 0 -61.6 Z" fill="url(#star)"/>
+      <circle r="9" fill="#fff8ec" filter="url(#soft)"/>
+    </g>
+  </g>
+
+  <line x1="446" y1="118" x2="446" y2="362" stroke="url(#divider)" stroke-width="1"/>
+
+  <g>
+    <circle cx="560" cy="96" r="3" fill="#ff8a4c">
+      <animate attributeName="opacity" values=".3;1;.3" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="574" y="101" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12" letter-spacing="4" fill="#ffc9a0" fill-opacity=".72">M0 CORE · ONLINE</text>
+  </g>
+
+  <text x="470" y="192" font-family="'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', serif" font-size="78" font-weight="900" letter-spacing="10" fill="url(#title)">豆包工作台</text>
+  <text x="474" y="246" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="14" letter-spacing="5.5" fill="#d9c7b6" fill-opacity=".62">DOUBAO WORK · M0 CORE SYSTEM</text>
+  <rect x="472" y="266" width="520" height="2" rx="1" fill="url(#rule)" opacity=".7"/>
+
+  <text x="472" y="318" font-family="'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="23" letter-spacing="1" fill="#f4e9dc" fill-opacity=".9">「星核聚形」开机动画  ×  「极光流场」动态主界面</text>
+
+  <g font-family="'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" letter-spacing="2" fill="#ffd3a6">
+    <rect x="472" y="346" width="156" height="36" rx="18" fill="#ff8a4c" fill-opacity=".1" stroke="#ffaa6e" stroke-opacity=".38"/>
+    <text x="550" y="369" text-anchor="middle">纯 Canvas 实时渲染</text>
+
+    <rect x="640" y="346" width="132" height="36" rx="18" fill="#ff8a4c" fill-opacity=".1" stroke="#ffaa6e" stroke-opacity=".38"/>
+    <text x="706" y="369" text-anchor="middle">零依赖单文件</text>
+
+    <rect x="784" y="346" width="112" height="36" rx="18" fill="#ff8a4c" fill-opacity=".1" stroke="#ffaa6e" stroke-opacity=".38"/>
+    <text x="840" y="369" text-anchor="middle">点击可跳过</text>
+
+    <rect x="908" y="346" width="124" height="36" rx="18" fill="#63e6d4" fill-opacity=".07" stroke="#63e6d4" stroke-opacity=".32"/>
+    <text x="970" y="369" text-anchor="middle" fill="#a9f3e8">可重播开机</text>
+  </g>
+
+  <text x="472" y="424" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12" letter-spacing="3" fill="#f5efe4" fill-opacity=".34">github.com/qaz825/doubao-work-m0</text>
+</svg>
